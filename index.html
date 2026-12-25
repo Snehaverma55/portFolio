@@ -4,234 +4,332 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sneha Verma | Full Stack Web Developer</title>
+    <meta name="description"
+        content="Portfolio of Sneha Verma, an IT undergraduate and full-stack, agentic AI developer.">
+    <title>Sneha Verma | Full-Stack & Agentic AI Developer</title>
 
-    <!-- CSS -->
-    <link rel="stylesheet" href="style.css">
-
-    <!-- Google Font -->
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-
-    <!-- Font Awesome -->
-    <link rel="stylesheet"
-        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
-
-    <!-- AOS Animation -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
     <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
+    <header class="site-header">
+        <nav class="navbar" aria-label="Main navigation">
+            <a class="logo" href="#home" aria-label="Sneha Verma, home">
+                <span>SV</span>
+                <span class="logo-text">Sneha Verma</span>
+            </a>
 
-    <!-- Navbar -->
+            <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
 
-    <header>
-
-        <nav>
-
-            <h2 class="logo">Sneha Verma</h2>
-
-            <ul>
-
-                <li><a href="#home">Home</a></li>
-
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
                 <li><a href="#about">About</a></li>
-
                 <li><a href="#skills">Skills</a></li>
-
                 <li><a href="#projects">Projects</a></li>
-
+                <li><a href="#experience">Experience</a></li>
                 <li><a href="#contact">Contact</a></li>
-
             </ul>
-
         </nav>
-
     </header>
 
-    <!-- Hero -->
-
-    <section class="hero" id="home">
-
-        <div class="hero-text" data-aos="fade-right">
-
-            <h3>Hello, I'm</h3>
-
-            <h1>Sneha Verma</h1>
-
-            <h2><span id="element"></span></h2>
-
-            <p>
-
-                Passionate Full Stack Web Developer specializing in the MERN Stack.
-                I love building scalable web applications and solving real-world problems.
-
-            </p>
-
-            <div class="buttons">
-
-                <a href="https://docs.google.com/document/d/1YJ2yGQVHc1XVYL_9Q7yk9hJY-l3lAB7JasMPJSUedZc/edit?usp=sharing" class="btn">Download Resume</a>
-
-                <a href="#projects" class="btn2">View Projects</a>
-
-            </div>
-
-            <div class="social">
-
-                <a href="https://github.com/Snehaverma55"><i class="fab fa-github"></i></a>
-
-                <a href="https://www.linkedin.com/in/sneha-verma-90b313319/"><i class="fab fa-linkedin"></i></a>
-
-                <a href="#"><i class="fas fa-envelope"></i></a>
-
-            </div>
-
-        </div>
-
-        <div class="hero-image" data-aos="fade-left">
-
-            <img src="images/profile.png" alt="Sneha Verma">
-
-        </div>
-
-    </section>
-
-    <!-- About -->
-
-    <section class="about" id="about">
-
-        <h2>About Me</h2>
-
-        <p>
-
-            I'm Sneha Verma, a passionate Full Stack Web Developer with strong knowledge
-            of HTML, CSS, JavaScript, React.js, Node.js, Express.js, MongoDB and Python.
-            I enjoy developing responsive web applications and solving Data Structures &
-            Algorithms problems.
-
-        </p>
-
-    </section>
-
-    <!-- Skills -->
-
-    <section class="skills" id="skills">
-
-        <h2>Skills</h2>
-
-        <div class="skill-box">
-
-            <div class="card">HTML5</div>
-
-            <div class="card">CSS3</div>
-
-            <div class="card">JavaScript</div>
-
-            <div class="card">React.js</div>
-
-            <div class="card">Node.js</div>
-
-            <div class="card">Express.js</div>
-
-            <div class="card">MongoDB</div>
-
-            <div class="card">Python</div>
-
-            <div class="card">C++</div>
-
-            <div class="card">Git & GitHub</div>
-
-        </div>
-
-    </section>
-
-    <!-- Projects -->
-
-    <section class="projects" id="projects">
-
-        <h2>Projects</h2>
-
-        <div class="project-container">
-
-            <div class="project-card">
-
-                <img src="images/buyNest.png">
-
-                <h3><a href="https://github.com/Snehaverma55/Ecommerce">BuyNest</a></h3>
-
-                <p>
-
-                    Full Stack MERN E-Commerce Website with Authentication,
-                    Cart, Orders, Admin Dashboard & Cloudinary.
-
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-copy" data-aos="fade-right">
+                <div class="availability"><span></span> Available for SDE internships</div>
+                <p class="eyebrow">Hello, I'm</p>
+                <h1>Sneha Verma</h1>
+                <h2>I build <span id="element"></span></h2>
+                <p class="hero-description">
+                    IT undergraduate at IIIT Bhopal building thoughtful MERN applications,
+                    REST APIs, and agentic AI products that solve real problems.
                 </p>
 
+                <div class="hero-actions">
+                    <a class="btn btn-primary"
+                        href="https://docs.google.com/document/d/1YJ2yGQVHc1XVYL_9Q7yk9hJY-l3lAB7JasMPJSUedZc/edit?usp=sharing"
+                        target="_blank" rel="noopener noreferrer">
+                        View Resume <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+                    <a class="btn btn-secondary" href="#projects">Explore Projects <i
+                            class="fa-solid fa-arrow-down"></i></a>
+                </div>
+
+                <div class="social-links" aria-label="Social links">
+                    <a href="https://github.com/Snehaverma55" target="_blank" rel="noopener noreferrer"
+                        aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/sneha-verma-90b313319/" target="_blank"
+                        rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="mailto:snehaver502@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+                </div>
             </div>
 
-            <div class="project-card">
+            <div class="hero-visual" data-aos="fade-left">
+                <div class="glow glow-one"></div>
+                <div class="glow glow-two"></div>
+                <div class="profile-frame">
+                    <img src="images/profile.png" alt="Portrait of Sneha Verma">
+                </div>
+                <div class="floating-chip chip-one"><i class="fa-solid fa-code"></i> Full-Stack</div>
+                <div class="floating-chip chip-two"><i class="fa-solid fa-wand-magic-sparkles"></i> Agentic AI</div>
+            </div>
+        </section>
 
-                <img src="images/feedingHearts.png">
+        <section class="about section" id="about">
+            <div class="section-heading" data-aos="fade-up">
+                <p class="eyebrow">A little about me</p>
+                <h2>Engineering ideas into<br><span>products people can use.</span></h2>
+            </div>
 
-                <h3><a href="https://github.com/Snehaverma55/strategy-blitz">Feeding Hearts</a></h3>
+            <div class="about-grid">
+                <div class="about-copy" data-aos="fade-right">
+                    <p>
+                        I'm a B.Tech Information Technology undergraduate at IIIT Bhopal with a
+                        <strong>8.13 CGPA</strong>. I enjoy working across the stack, from
+                        responsive React interfaces and secure Node.js APIs to databases,
+                        LLM integrations, and multi-agent workflows.
+                    </p>
+                    <p>
+                        My approach combines strong computer science fundamentals with
+                        hands-on product development, clean architecture, and an eye for user experience.
+                    </p>
+                </div>
 
+                <div class="stats-grid" data-aos="fade-left">
+                    <article>
+                        <strong>8.13</strong>
+                        <span>CGPA at IIIT Bhopal</span>
+                    </article>
+                    <article>
+                        <strong>3+</strong>
+                        <span>Core AI platform modules</span>
+                    </article>
+                    <article>
+                        <strong>15+</strong>
+                        <span>REST APIs architected</span>
+                    </article>
+                    <article>
+                        <strong>1749</strong>
+                        <span>LeetCode peak rating</span>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="skills section" id="skills">
+            <div class="section-heading centered" data-aos="fade-up">
+                <p class="eyebrow">Technical toolkit</p>
+                <h2>Skills built through<br><span>building and shipping.</span></h2>
+            </div>
+
+            <div class="skills-grid">
+                <article class="skill-group" data-aos="fade-up">
+                    <div class="skill-icon"><i class="fa-solid fa-code"></i></div>
+                    <h3>Languages & CS</h3>
+                    <div class="tags">
+                        <span>C++</span><span>C</span><span>Python</span><span>JavaScript</span>
+                        <span>SQL</span><span>DSA</span><span>OOP</span><span>DBMS</span>
+                    </div>
+                </article>
+
+                <article class="skill-group" data-aos="fade-up" data-aos-delay="100">
+                    <div class="skill-icon"><i class="fa-solid fa-layer-group"></i></div>
+                    <h3>Full-Stack</h3>
+                    <div class="tags">
+                        <span>React.js</span><span>Redux Toolkit</span><span>Node.js</span>
+                        <span>Express.js</span><span>MongoDB</span><span>MySQL</span>
+                        <span>REST APIs</span><span>JWT</span><span>Tailwind CSS</span>
+                    </div>
+                </article>
+
+                <article class="skill-group" data-aos="fade-up" data-aos-delay="200">
+                    <div class="skill-icon"><i class="fa-solid fa-brain"></i></div>
+                    <h3>Agentic AI</h3>
+                    <div class="tags">
+                        <span>LangChain</span><span>LangGraph</span><span>MCP</span>
+                        <span>LLMs</span><span>AI Agents</span><span>Tool Calling</span>
+                        <span>Gemini API</span><span>Prompt Engineering</span>
+                    </div>
+                </article>
+
+                <article class="skill-group" data-aos="fade-up" data-aos-delay="300">
+                    <div class="skill-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+                    <h3>Tools & Platforms</h3>
+                    <div class="tags">
+                        <span>Git & GitHub</span><span>Postman</span><span>Vercel</span>
+                        <span>Render</span><span>Firebase</span><span>Cloudinary</span>
+                        <span>Razorpay</span><span>CI/CD</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="projects section" id="projects">
+            <div class="section-heading" data-aos="fade-up">
+                <p class="eyebrow">Selected work</p>
+                <h2>Projects that turn<br><span>ideas into experiences.</span></h2>
+            </div>
+
+            <div class="project-list">
+                <article class="project-card featured" data-aos="fade-up">
+                    <div class="project-preview preview-assistant">
+                        <div class="preview-toolbar"><i></i><i></i><i></i></div>
+                        <div class="preview-content">
+                            <div class="voice-orb"><i class="fa-solid fa-microphone-lines"></i></div>
+                            <div class="preview-lines"><span></span><span></span><span></span></div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-number">01</div>
+                        <p class="project-kicker">Voice AI · MERN</p>
+                        <h3>Virtual Assistant</h3>
+                        <p>
+                            A voice-controlled MERN assistant that understands spoken prompts,
+                            generates context-aware responses with Gemini, and speaks answers back.
+                        </p>
+                        <div class="project-tags">
+                            <span>React.js</span><span>Node.js</span><span>Gemini API</span>
+                            <span>Web Speech API</span><span>MongoDB</span>
+                        </div>
+                        <a class="project-link" href="https://virtual-assistant-three-beta.vercel.app/"
+                            target="_blank" rel="noopener noreferrer">
+                            Visit live project <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <article class="project-card" data-aos="fade-up">
+                    <div class="project-preview preview-agents">
+                        <div class="agent-node node-one"><i class="fa-solid fa-robot"></i></div>
+                        <div class="agent-node node-two"><i class="fa-solid fa-bolt"></i></div>
+                        <div class="agent-node node-three"><i class="fa-solid fa-plug"></i></div>
+                        <div class="agent-line line-one"></div>
+                        <div class="agent-line line-two"></div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-number">02</div>
+                        <p class="project-kicker">Agentic AI · Full-Stack</p>
+                        <h3>AI Automation Platform</h3>
+                        <p>
+                            Build, configure, and orchestrate AI agents and automated workflows
+                            with LangChain, LangGraph, MCP, dynamic tools, and context management.
+                        </p>
+                        <div class="project-tags">
+                            <span>LangChain</span><span>LangGraph</span><span>MCP</span>
+                            <span>React.js</span><span>Node.js</span><span>MongoDB</span>
+                        </div>
+                        <a class="project-link"
+                            href="https://ai-automation-platform-agents-build.vercel.app/" target="_blank"
+                            rel="noopener noreferrer">
+                            Visit live project <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <article class="project-card" data-aos="fade-up">
+                    <div class="project-preview preview-store">
+                        <img src="images/buyNest.png" alt="BuyNest e-commerce dashboard preview">
+                    </div>
+                    <div class="project-info">
+                        <div class="project-number">03</div>
+                        <p class="project-kicker">E-Commerce · MERN</p>
+                        <h3>BuyNest</h3>
+                        <p>
+                            A full-stack e-commerce platform with 15+ REST endpoints, JWT role-based
+                            access, Razorpay payments, Cloudinary uploads, and an admin dashboard.
+                        </p>
+                        <div class="project-tags">
+                            <span>React.js</span><span>Redux Toolkit</span><span>Express.js</span>
+                            <span>Razorpay</span><span>Cloudinary</span>
+                        </div>
+                        <a class="project-link" href="https://ecommerce-ycua.vercel.app/" target="_blank"
+                            rel="noopener noreferrer">
+                            Visit live project <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="experience section" id="experience">
+            <div class="section-heading centered" data-aos="fade-up">
+                <p class="eyebrow">Beyond code</p>
+                <h2>Leadership and<br><span>community impact.</span></h2>
+            </div>
+
+            <div class="timeline">
+                <article class="timeline-item" data-aos="fade-up">
+                    <div class="timeline-date">Dec 2026 – Present</div>
+                    <div>
+                        <h3>Organizer, Google Developer Groups IIIT Bhopal</h3>
+                        <p>Organizing technical workshops and developer events with organizers and speakers.</p>
+                    </div>
+                </article>
+                <article class="timeline-item" data-aos="fade-up">
+                    <div class="timeline-date">Nov 2025 – Dec 2026</div>
+                    <div>
+                        <h3>Executive Member, GDG IIIT Bhopal</h3>
+                        <p>Led 10+ workshops, engaged 150+ students, and founded a mentorship program for 50+ juniors.</p>
+                    </div>
+                </article>
+                <article class="timeline-item" data-aos="fade-up">
+                    <div class="timeline-date">Jan 2026 – Oct 2026</div>
+                    <div>
+                        <h3>Assistant Social Media Lead, Xploit IIIT Bhopal</h3>
+                        <p>Published 50+ cybersecurity posts and directed campaigns across three platforms.</p>
+                    </div>
+                </article>
+            </div>
+
+            <div class="achievement-strip" data-aos="fade-up">
+                <i class="fa-solid fa-trophy"></i>
+                <p><strong>Competitive programming:</strong> 30+ rated contests, LeetCode peak 1749,
+                    CodeChef 2-Star peak 1506, and DSA problems across LeetCode, CodeChef, and Codeforces.</p>
+            </div>
+        </section>
+
+        <section class="contact section" id="contact">
+            <div class="contact-card" data-aos="fade-up">
+                <p class="eyebrow">Let's build something</p>
+                <h2>Have a project in mind?<br><span>Let's talk.</span></h2>
                 <p>
-
-                    Food Donation Platform connecting donors with NGOs
-                    to reduce food waste.
-
+                    I'm currently seeking SDE, full-stack, backend, and AI engineering internships.
+                    I'd love to hear about your team and the problems you're solving.
                 </p>
-
+                <div class="contact-actions">
+                    <a class="btn btn-primary" href="mailto:snehaver502@gmail.com">
+                        <i class="fa-solid fa-envelope"></i> Email Me
+                    </a>
+                    <a class="btn btn-secondary" href="https://www.linkedin.com/in/sneha-verma-90b313319/"
+                        target="_blank" rel="noopener noreferrer">
+                        <i class="fab fa-linkedin-in"></i> LinkedIn
+                    </a>
+                </div>
             </div>
-
-            <div class="project-card">
-
-                <img src="images/taskmanager.png">
-
-                <h3><a href="https://github.com/Snehaverma55/taskManager"></a>Task Manager</h3>
-
-                <p>
-
-                    MERN application with JWT Authentication and CRUD operations.
-
-                </p>
-
-            </div>
-
-        </div>
-
-    </section>
-
-    <!-- Contact -->
-
-    <section class="contact" id="contact">
-
-        <h2>Contact Me</h2>
-
-        <p>Email: snehaver502@gmail.com</p>
-
-        <p>LinkedIn: <a href="https://www.linkedin.com/in/sneha-verma-90b313319/">Sneha Verma</a> </p>
-
-        <p>GitHub: <a href="https://github.com/Snehaverma55">Snehaverma55</a></p>
-
-    </section>
+        </section>
+    </main>
 
     <footer>
-
-        © Sneha Verma | Full Stack Web Developer
-
+        <div>
+            <a class="logo footer-logo" href="#home"><span>SV</span><span class="logo-text">Sneha Verma</span></a>
+            <p>Full-Stack & Agentic AI Developer</p>
+        </div>
+        <p>© <span id="year"></span> Sneha Verma. Built with care.</p>
     </footer>
 
-    <!-- Typed.js -->
-
     <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
-
-    <!-- AOS -->
-
     <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
-
-    <!-- JS -->
-
     <script src="script.js"></script>
-
 </body>
 
 </html>
